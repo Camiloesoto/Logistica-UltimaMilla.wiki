@@ -1,17 +1,3 @@
-¡Perfecto! Estás en el camino correcto. Lo que me muestras en GitHub Wiki es **exactamente** donde debes documentar todo lo relacionado con el **Sprint 0 – Definición del Producto**. Aquí van las respuestas y sugerencias a tus dudas con base en lo que estás haciendo:
-
----
-
-## ✅ ¿El Sprint 0 va en un documento del proyecto en la wiki?
-**Sí, 100%.** Cada sprint debe tener su propia sección o página dentro del wiki.
-
-En tu caso, como ya estás creando la página llamada **`Sprint 0 - Definición del Producto`**, eso es lo correcto.
-
----
-
-## 📂 ¿Cómo deberías estructurar el contenido dentro de esa página?
-
-Usando **Markdown** (como estás haciendo en GitHub Wiki), aquí tienes una plantilla lista para que copies y pegues en esa vista y la edites conforme vayas completando los puntos del Sprint 0:
 
 ```markdown
 # 🏁 Sprint 0 – Definición del Producto
